@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AwardsHub.Catalog.Api/AwardsHub.Catalog.Api.csproj" />
+  <Project Path="AwardsHub.Catalog.ArchitectureTests/AwardsHub.Catalog.ArchitectureTests.csproj" />
+  <Project Path="AwardsHub.Catalog.Contracts/AwardsHub.Catalog.Contracts.csproj" />
+  <Project Path="AwardsHub.Catalog.IntegrationTests/AwardsHub.Catalog.IntegrationTests.csproj" />
+  <Project Path="AwardsHub.Catalog/AwardsHub.Catalog.csproj" />
+</Solution>
