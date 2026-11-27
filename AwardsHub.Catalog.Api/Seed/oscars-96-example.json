@@ -1,0 +1,140 @@
+{
+  "ceremony": {
+    "name": "Academy Awards",
+    "slug": "oscars",
+    "domain": "film",
+    "venue": "Dolby Theatre",
+    "officialSite": "https://www.oscars.org"
+  },
+  "edition": {
+    "year": 2024,
+    "startsAt": "2024-03-10T23:00:00Z",
+    "status": "completed"
+  },
+  "categories": [
+    {
+      "name": "Best Picture",
+      "expectedNomineeType": "work",
+      "sortOrder": 1,
+      "nominations": [
+        {
+          "isWinner": true,
+          "status": "active",
+          "participants": [
+            { "role": "film", "work": { "type": "film", "title": "Oppenheimer", "year": 2023, "originalTitle": "Oppenheimer", "shortDescription": "Example seed data." } }
+          ],
+          "externalLinks": [
+            { "entityType": "nomination", "source": "imdb", "externalId": "tt15398776-best-picture", "url": "https://www.imdb.com/title/tt15398776/" }
+          ]
+        },
+        {
+          "isWinner": false,
+          "status": "active",
+          "participants": [
+            { "role": "film", "work": { "type": "film", "title": "Barbie", "year": 2023, "originalTitle": "Barbie", "shortDescription": "Example seed data." } }
+          ]
+        },
+        {
+          "isWinner": false,
+          "status": "active",
+          "participants": [
+            { "role": "film", "work": { "type": "film", "title": "Killers of the Flower Moon", "year": 2023, "originalTitle": "Killers of the Flower Moon", "shortDescription": "Example seed data." } }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Best Director",
+      "expectedNomineeType": "person",
+      "sortOrder": 2,
+      "nominations": [
+        {
+          "isWinner": true,
+          "status": "active",
+          "participants": [
+            { "role": "director", "person": { "name": "Christopher Nolan", "type": "individual" } }
+          ],
+          "externalLinks": [
+            { "entityType": "person", "source": "imdb", "externalId": "nm0634240", "url": "https://www.imdb.com/name/nm0634240/" }
+          ]
+        },
+        {
+          "isWinner": false,
+          "status": "active",
+          "participants": [
+            { "role": "director", "person": { "name": "Martin Scorsese", "type": "individual" } }
+          ]
+        },
+        {
+          "isWinner": false,
+          "status": "active",
+          "participants": [
+            { "role": "director", "person": { "name": "Yorgos Lanthimos", "type": "individual" } }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Best Original Score",
+      "expectedNomineeType": "person",
+      "sortOrder": 3,
+      "nominations": [
+        {
+          "isWinner": true,
+          "status": "active",
+          "note": "Example tie winner.",
+          "participants": [
+            { "role": "composer", "person": { "name": "Example Composer A", "type": "individual" } }
+          ]
+        },
+        {
+          "isWinner": true,
+          "status": "active",
+          "note": "Example tie winner.",
+          "participants": [
+            { "role": "composer", "person": { "name": "Example Composer B", "type": "individual" } }
+          ]
+        },
+        {
+          "isWinner": false,
+          "status": "active",
+          "participants": [
+            { "role": "composer", "person": { "name": "Example Composer C", "type": "individual" } }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Best Original Screenplay",
+      "expectedNomineeType": "person",
+      "sortOrder": 4,
+      "nominations": [
+        {
+          "isWinner": true,
+          "status": "active",
+          "participants": [
+            { "role": "writer", "person": { "name": "Justine Triet", "type": "individual" } },
+            { "role": "writer", "person": { "name": "Arthur Harari", "type": "individual" } }
+          ],
+          "externalLinks": [
+            { "entityType": "nomination", "source": "oscars", "externalId": "oscars-96-original-screenplay-anatomy", "url": "https://www.oscars.org/oscars/ceremonies/2024" }
+          ]
+        },
+        {
+          "isWinner": false,
+          "status": "active",
+          "participants": [
+            { "role": "writer", "person": { "name": "Example Writer A", "type": "individual" } }
+          ]
+        },
+        {
+          "isWinner": false,
+          "status": "active",
+          "participants": [
+            { "role": "writer", "person": { "name": "Example Writer B", "type": "individual" } }
+          ]
+        }
+      ]
+    }
+  ]
+}
