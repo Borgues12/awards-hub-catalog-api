@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/header.png" alt="AwardsHub Catalog" width="720">
+  <img src="assets/awards-banner.jpg" alt="AwardsHub Catalog" width="720">
 </p>
 
 # AwardsHub Catalog (P1)
